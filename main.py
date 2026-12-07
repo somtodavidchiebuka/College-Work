@@ -1,28 +1,21 @@
 from flask import Flask, render_template
-import random
 
 app = Flask(__name__)
 
+
 @app.route('/')
-def hello2():
-    return render_template('index.html')
+def thanks():
+    person = 'Bob'
+    action = 'dancing'
+    gift = 'roses'
+    noun = 'person'
+    regards = 'Kind Regards'
+    author = 'Somto Chiebuka'
+    return render_template('index.html',
+                           name=person, verb=action,
+                           gift=gift, noun=noun,
+                           closing_word=regards, author=author)
 
-@app.route('/donations')
-def hello():
-    message = 'Donations: £{0}'
-    num = random.randint(0, 1000)  # Select a random number from 1 to 25.
-    return message.format(num)
-
-@app.route('/viewers')
-def hello1():
-    message = 'Viewer Counts: {0}'
-    num = random.randint(0, 1000)  # Select a random number from 1 to 25.
-    return message.format(num)
-
-
-@app.route('/web')
-def web():
-    return render_template('newpage.html')
 
 if __name__ == '__main__':
     app.run(debug=True)
