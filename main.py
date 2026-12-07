@@ -5,7 +5,7 @@ app = Flask(__name__)
 
 @app.route('/')
 def hello2():
-    return render_template('web.html')
+    return render_template('index.html')
 
 @app.route('/donations')
 def hello():
