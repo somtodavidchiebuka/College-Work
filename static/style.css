@@ -1,0 +1,15 @@
+p {
+    color: white;
+}
+
+section {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    background-color: #004161;
+    font-size: 18pt;
+}
+
+.text {
+    color: green;
+}
+

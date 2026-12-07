@@ -1,10 +1,30 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Title New page</title>
-</head>
-<body>
-    Title New Page
-</body>
+<html>
+   <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width">
+      <title>Thank You Note</title>
+       <link rel='stylesheet' type='text/css' href="{{ url_for('static', filename='style.css') }}" >
+   </head>
+   <body>
+   <!-- Navigation Section -->
+      <nav>
+         <a href="{{ url_for('index_p') }}">home</a>
+         <a href="{{ url_for('newpag') }}">page 1</a>
+      </nav>
+
+
+   <!-- Page Content -->
+      <section style="font-size: 18pt;">
+            <h1>Page 1</h1>
+          <p>Dear <span class="text">{{name}}</span>,</p>
+            <p>
+                Thank you <span class="text"><em>so much</em></span> for the <span class="text">{{gift}}</span>.
+                I'm having lots of fun <span class="text">{{verb.capitalize()}}</span> with it.
+                It's already made me a better <span class="text">{{noun}}!</span>
+            </p>
+          <p><span class="text">{{closing_word}}</span>,</p>
+          <p><span class="text">{{author}}</span></p>
+      </section>
+   </body>
 </html>
